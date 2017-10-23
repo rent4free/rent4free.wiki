@@ -12,6 +12,6 @@ A 2013 study states that 53% of real estate transactions were influenced by the 
 
 **Online Booking** – Users are allowed to book the property of their choice in advance by paying a small booking amount. This feature is of great help to NRIs and people living in other cities looking for a dream home in a farther place. 
 
-**Author Bio : **
+**Author Bio** : 
 
 Rent4free is a leading online [https://rent4free.com/](https://rent4free.com/) portal providing 100% verified listings of properties for rent in India, areas including all major cities like Chennai and Bangalore.
